@@ -3,8 +3,8 @@
 # References
 
 ## Conditional Average Treatment Effect Estimation
-* Kennedy, Edward H. "Optimal doubly robust estimation of heterogeneous causal effects." arXiv preprint arXiv:2004.14497 (2020) ([paper](https://arxiv.org/abs/2004.14497), [video](https://youtu.be/AUOnAfUjDVE))
-* Chernozhukov, Victor, et al. “Double/Debiased Machine Learning for Treatment and Structural Parameters.” The Econometrics Journal, vol. 21, no. 1, Feb. 2018, pp. C1–68. DOI.org (Crossref), doi:10.1111/ectj.12097
+* **DR-Learner**: Kennedy, Edward H. "Optimal doubly robust estimation of heterogeneous causal effects." arXiv preprint arXiv:2004.14497 (2020) ([paper](https://arxiv.org/abs/2004.14497), [video](https://youtu.be/AUOnAfUjDVE))
+* **Double ML**: Chernozhukov, Victor, et al. “Double/Debiased Machine Learning for Treatment and Structural Parameters.” The Econometrics Journal, vol. 21, no. 1, Feb. 2018, pp. C1–68. DOI.org (Crossref), doi:10.1111/ectj.12097 ([paper](https://arxiv.org/pdf/1608.00060.pdf))
 
 ## Policy Learning
 * Athey, Susan, and Stefan Wager. “Policy Learning With Observational Data.” Econometrica, vol. 89, no. 1, 2021, pp. 133–61. DOI.org (Crossref), doi:10.3982/ECTA15732.
